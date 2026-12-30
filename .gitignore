@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pkl
+*.pt
+*.pth
+*.ckpt
+outputs/
+datasets/**/*.txt
+datasets/**/*.csv
+datasets/**/*.json
